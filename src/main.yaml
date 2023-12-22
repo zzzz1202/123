@@ -27,7 +27,7 @@ $schema: Dialog
     #注意各个层级的缩进关系哦！
 
     - 视频:
-        地址: vod:60de17a4a0b071ee805b7630a6ac0102 
+        地址: https://res.pandateacher.com/U87PPZGS1703242927187.mp4
         对齐: 居中
         默认倍速: 1.0
 
@@ -50,7 +50,7 @@ $schema: Dialog
             等级: 2
 
     - 视频:
-        地址: vod:d058db05a0b571eea84a4710b4ba0102
+        地址: https://res.pandateacher.com/QY3JBJ5A1703243284742.mp4
         对齐: 居中
         默认倍速: 1.0
     - 发言:
@@ -67,7 +67,7 @@ $schema: Dialog
             标题: 2.利用度加创作工具生成推广短视频
             等级: 2        
     - 视频:
-        地址: vod:d0ddc279a0b671ee805b7630a6ac0102
+        地址: https://res.pandateacher.com/M5TMNZ7G1703242947990.mp4
         对齐: 居中
         默认倍速: 1.0
     - 发言:
