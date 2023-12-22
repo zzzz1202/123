@@ -1,0 +1,15 @@
+{
+  "name": "开启AI营销新篇章，用短视频为你的门店和产品赋能的副本",
+  "description": "123",
+  "version": "0.0.1",
+  "main": "main",
+  "input": "src",
+  "output": "out",
+  "schema": {
+    "url": "https://cleword.cn/modelling/surfer/schema"
+  },
+  "system": {
+    "name": "Surfer",
+    "url": "https://cleword.cn/client/surfer/#/system"
+  }
+}
