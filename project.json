@@ -1,7 +1,7 @@
 {
   "name": "开启AI营销新篇章，用短视频为你的门店和产品赋能的副本",
-  "description": "利用AI工具，快速生成推广短视频。",
-  "version": "0.0.1",
+  "description": "利用AI工具快速生成推广短视频",
+  "version": "0.0.2",
   "main": "main",
   "input": "src",
   "output": "out",
